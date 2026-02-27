@@ -1,0 +1,49 @@
+2026-02-18 11:46:39,944 - main - INFO - === Logging system initialized ===
+2026-02-18 11:46:39,944 - main - INFO - Log file: logs/app_20260218_114639.log
+2026-02-18 11:46:39,944 - main - INFO - Log level: INFO
+2026-02-18 11:46:39,944 - main - INFO - Timestamp: 20260218_114639
+2026-02-18 11:46:40,619 - main - INFO - Included router: routers.aihub.router
+2026-02-18 11:46:40,640 - main - INFO - Included router: routers.auth.router
+2026-02-18 11:46:40,642 - main - INFO - Included router: routers.health.router
+2026-02-18 11:46:40,661 - main - INFO - Included router: routers.settings.router
+2026-02-18 11:46:40,807 - main - INFO - Included router: routers.storage.router
+2026-02-18 11:46:40,817 - main - INFO - Included router: routers.user.router
+2026-02-18 11:46:40,819 - main - INFO - === Application startup initiated ===
+2026-02-18 11:46:40,819 - services.database - DEBUG - [DB_OP] Starting database initialization
+2026-02-18 11:46:40,819 - services.database - INFO - 🔧 Starting database initialization...
+2026-02-18 11:46:40,819 - core.database - INFO - Starting database initialization...
+2026-02-18 11:46:40,819 - core.config - DEBUG - Read dynamic attribute database_url from environment variable DATABASE_URL
+2026-02-18 11:46:40,819 - core.database - INFO - Normalizing database URL for async compatibility...
+2026-02-18 11:46:40,820 - core.database - INFO - Creating async database engine...
+2026-02-18 11:46:40,820 - core.database - INFO - Using QueuePool with connection pooling for non-Lambda environment
+2026-02-18 11:46:41,069 - core.database - INFO - Database engine created successfully
+2026-02-18 11:46:41,069 - core.database - INFO - Creating async session maker...
+2026-02-18 11:46:41,069 - core.database - INFO - Async session maker created successfully
+2026-02-18 11:46:41,069 - core.database - INFO - Database connection initialized successfully
+2026-02-18 11:46:41,069 - services.database - INFO - 🔧 Database connection initialized, now creating tables if tables not exist...
+2026-02-18 11:46:41,070 - core.database - DEBUG - [DB_OP] Starting create_tables
+2026-02-18 11:46:41,070 - core.database - INFO - 🔧 Starting table creation...
+2026-02-18 11:46:42,463 - core.database - INFO - Tables initialized successfully
+2026-02-18 11:46:42,463 - core.database - DEBUG - [DB_OP] Create tables completed in 1.3936s
+2026-02-18 11:46:42,530 - services.database - INFO - 🔧 Table creation completed
+2026-02-18 11:46:42,530 - services.database - INFO - Database initialized successfully
+2026-02-18 11:46:42,531 - services.database - DEBUG - [DB_OP] Database initialization completed in 1.7120s
+2026-02-18 11:46:42,532 - services.mock_data - INFO - mock_data directory not found, skipping mock initialization
+2026-02-18 11:46:42,532 - services.database - DEBUG - [DB_OP] Starting database initialization
+2026-02-18 11:46:42,532 - services.database - INFO - 🔧 Starting database initialization...
+2026-02-18 11:46:42,533 - core.database - INFO - Starting database initialization...
+2026-02-18 11:46:42,533 - core.database - INFO - Database already initialized
+2026-02-18 11:46:42,533 - services.database - INFO - 🔧 Database connection initialized, now creating tables if tables not exist...
+2026-02-18 11:46:42,533 - core.database - DEBUG - [DB_OP] Starting create_tables
+2026-02-18 11:46:42,533 - core.database - INFO - Tables already initialized
+2026-02-18 11:46:42,533 - services.database - INFO - 🔧 Table creation completed
+2026-02-18 11:46:42,533 - services.database - INFO - Database initialized successfully
+2026-02-18 11:46:42,533 - services.database - DEBUG - [DB_OP] Database initialization completed in 0.0012s
+2026-02-18 11:46:42,533 - core.config - DEBUG - Read dynamic attribute admin_user_id from environment variable ADMIN_USER_ID
+2026-02-18 11:46:42,534 - core.config - DEBUG - Read dynamic attribute admin_user_email from environment variable ADMIN_USER_EMAIL
+2026-02-18 11:46:43,000 - services.auth - DEBUG - Admin user 937393 already exists
+2026-02-18 11:46:43,066 - main - INFO - === Application startup completed successfully ===
+2026-02-18 11:49:14,640 - services.database - DEBUG - [DB_OP] Starting database close
+2026-02-18 11:49:14,711 - core.database - INFO - Database connection closed and engine disposed
+2026-02-18 11:49:14,712 - services.database - INFO - Database connections closed
+2026-02-18 11:49:14,712 - services.database - DEBUG - [DB_OP] Database close completed in 0.0720s

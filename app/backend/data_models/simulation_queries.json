@@ -1,0 +1,65 @@
+{
+    "title": "simulation_queries",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "investment_amount": {
+            "type": "number",
+            "description": "Investment amount in euros"
+        },
+        "round": {
+            "type": "string",
+            "description": "Investment round: preSeed, seriesA, seriesB"
+        },
+        "exit_scenario": {
+            "type": "string",
+            "description": "Exit scenario: conservative, base, optimistic"
+        },
+        "ownership_pct": {
+            "type": "number",
+            "description": "Calculated ownership percentage"
+        },
+        "exit_value": {
+            "type": "number",
+            "description": "Calculated exit value in euros"
+        },
+        "multiple": {
+            "type": "number",
+            "description": "Calculated return multiple"
+        },
+        "irr": {
+            "type": "number",
+            "description": "Calculated annualized IRR percentage"
+        },
+        "ip_address": {
+            "type": "string",
+            "description": "IP address of the requester"
+        },
+        "user_agent": {
+            "type": "string",
+            "description": "User agent string of the requester"
+        },
+        "language": {
+            "type": "string",
+            "description": "Language preference: fr or en"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Timestamp of the simulation query"
+        }
+    },
+    "required": [
+        "id",
+        "investment_amount",
+        "round",
+        "exit_scenario",
+        "ownership_pct",
+        "exit_value",
+        "multiple",
+        "irr"
+    ]
+}

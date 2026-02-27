@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 7%;
+    --card: 36 43% 93%;
+    --card-foreground: 0 0% 7%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 7%;
+    --primary: 349 63% 14%;
+    --primary-foreground: 36 43% 93%;
+    --secondary: 349 75% 20%;
+    --secondary-foreground: 36 43% 93%;
+    --muted: 36 43% 93%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 38 48% 54%;
+    --accent-foreground: 0 0% 7%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 36 43% 85%;
+    --input: 36 43% 85%;
+    --ring: 38 48% 54%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 0 0% 7%;
+    --foreground: 0 0% 98%;
+    --card: 349 63% 14%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 7%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 349 63% 14%;
+    --primary-foreground: 36 43% 93%;
+    --secondary: 349 75% 20%;
+    --secondary-foreground: 36 43% 93%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 64%;
+    --accent: 38 48% 54%;
+    --accent-foreground: 0 0% 7%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 38 48% 54%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+/* African Pattern Background */
+.african-pattern {
+  background-image: url('https://mgx-backend-cdn.metadl.com/generate/images/937213/2026-01-28/9871dcc2-11cc-4ca4-976d-758b10952265.png');
+  background-size: 400px 400px;
+  background-repeat: repeat;
+  opacity: 0.15;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1E9DC;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3A0D1B;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #5A0F20;
+}
