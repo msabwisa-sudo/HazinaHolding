@@ -128,7 +128,6 @@ export default function Partners() {
         <div
           className="absolute inset-0 bg-cover bg-center opacity-20"
           style={{
-            backgroundImage: 'url(https://mgx-backend-cdn.metadl.com/generate/images/937213/2026-01-28/34709997-ca0f-43cf-a50c-652b25d3cd7b.png)',
           }}
         ></div>
         <div className="relative container mx-auto px-4 sm:px-6 lg:px-8 text-center">
